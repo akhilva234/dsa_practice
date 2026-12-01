@@ -58,18 +58,22 @@ void prims(int start){
 }
 
 int main(){
-    int start;
-
-    printf("Enter number of vertices: ");
+    int start,u,v,e;
+    printf("Enter no. of nodes:");
     scanf("%d",&n);
-
-    printf("Enter adjacency matrix:\n");
-
-    for(int i=0;i<n;i++){
-        for(int j=0;j<n;j++){
-            scanf("%d",&adj[i][j]);
+    printf("Enter no. of edges:");
+    scanf("%d",&e);
+for(int i=0;i<e;i++){
+    printf("Enter the edge(u:v)\n");
+        scanf("%d%d",&u,&v);
+        if(u>=0 && u<n && v>=0 && v<n){
+            adj[u][v]=1;
+            adj[v][u]=1;
+            
+        }else{
+            printf("Please enter a value of 1 or 0.");
+            i--; 
         }
-    }
 
     printf("Enter starting vertex: ");
     scanf("%d",&start);
