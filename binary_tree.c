@@ -56,12 +56,12 @@ struct Node *delete(struct Node *head,int key){
         if(head->left==NULL){
             struct Node *temp=head->right;
             free(head);
-            return temp->right;
+            return temp;
         }
         if(head->right==NULL){
             struct Node *temp=head->left;
             free(head);
-            return temp->left;
+            return temp;
         }
         struct Node *successor=findmin(head->right);
         head->val=successor->val;
