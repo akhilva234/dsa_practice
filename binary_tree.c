@@ -38,8 +38,8 @@ void inorder(struct Node *head){
 }
 struct Node *findmin(struct Node *current){
     struct Node *temp=current;
-    while(temp->right!=NULL){
-        temp=temp->right;
+    while(temp->left!=NULL){
+        temp=temp->left;
     }
     return temp;
 
