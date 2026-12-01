@@ -58,7 +58,7 @@ void prims(int start){
 }
 
 int main(){
-    int start,u,v,e;
+    int start,u,v,e,cost;
     printf("Enter no. of nodes:");
     scanf("%d",&n);
     printf("Enter no. of edges:");
@@ -66,9 +66,11 @@ int main(){
 for(int i=0;i<e;i++){
     printf("Enter the edge(u:v)\n");
         scanf("%d%d",&u,&v);
+    printf("Enter the cost\n");
+        scanf("%d",&cost);
         if(u>=0 && u<n && v>=0 && v<n){
-            adj[u][v]=1;
-            adj[v][u]=1;
+            adj[u][v]=cost;
+            adj[v][u]=cost;
             
         }else{
             printf("Please enter a value of 1 or 0.");
